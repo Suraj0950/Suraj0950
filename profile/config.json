@@ -1,7 +1,7 @@
 {
   "username": "Suraj0950",
   "name": "SURAJ",
-  "role": "Full stack developer and Gen AI developer who builds cinematic portfolio sites",
+  "role": "Aspiring Forward Deployed Engineer, Currently Full Stack & Generative AI Developer.",
   "location": "Jharkhand, India",
   "photo": {
     "file": "photo.jpg",
@@ -19,7 +19,7 @@
         "date": "now"
       },
       {
-        "message": "learn: DevOps and Docker",
+        "message": "learn: Cyber security with AI",
         "date": "now"
       },
       {
@@ -28,7 +28,7 @@
       },
       {
         "message": "init: full-stack developer, B.Tech student",
-        "date": "B.Tech"
+        "date": "now"
       }
     ]
   },

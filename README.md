@@ -1,7 +1,7 @@
 <!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Full stack developer and Gen AI developer who builds cinematic portfolio sites. Jharkhand, India."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Aspiring Forward Deployed Engineer, Currently I am Full Stack & Gen AI developer who builds Robust and Scaleable Applications. Jharkhand, India."></picture>
 </p>
 
 <p align="center">

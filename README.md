@@ -1,11 +1,11 @@
 <!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Aspiring Forward Deployed Engineer, Currently I am Full Stack & Gen AI developer who builds Robust and Scaleable Applications. Jharkhand, India."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Aspiring Forward Deployed Engineer, Currently Full Stack &#38; Generative AI Developer.. Jharkhand, India."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: feat: exploring GenAI, LLMs, RAG and MCP servers (now); learn: DevOps and Docker (now); practice: DSA with C++ (now); init: full-stack developer, B.Tech student (B.Tech)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: feat: exploring GenAI, LLMs, RAG and MCP servers (now); learn: Cyber security with AI (now); practice: DSA with C++ (now); init: full-stack developer, B.Tech student (now)"></picture>
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 261 commits, 9 prs, 0 issues, 4 stars, 14 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 266 commits, 9 prs, 0 issues, 4 stars, 14 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 45%, TypeScript 43%, C++ 6%, CSS 5%, Other 2%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="414 contributions in the last year. Current streak 1 day, longest 23 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="419 contributions in the last year. Current streak 1 day, longest 23 days."></picture>
 </p>
 
 <p align="center">
@@ -45,4 +45,3 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 </p>
-+

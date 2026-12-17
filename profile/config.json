@@ -1,0 +1,89 @@
+{
+  "username": "Suraj0950",
+  "name": "SURAJ",
+  "role": "Full stack developer and Gen AI developer who builds cinematic portfolio sites",
+  "location": "Jharkhand, India",
+  "photo": {
+    "file": "photo.jpg",
+    "background": true,
+    "colors": "original",
+    "rounded": ["tl", "br"],
+    "radius": 72,
+    "grid": 80,
+    "outline": [[253, 88], [277, 79], [307, 73], [340, 76], [367, 84], [387, 93], [400, 109], [405, 126], [402, 143], [392, 158], [387, 163], [397, 176], [405, 189], [410, 203], [433, 208], [450, 216], [450, 223], [443, 229], [442, 253], [433, 266], [417, 268], [415, 286], [412, 299], [413, 313], [408, 326], [410, 333], [405, 349], [397, 366], [383, 376], [370, 381], [372, 403], [375, 423], [397, 433], [420, 450], [480, 490], [545, 525], [572, 570], [590, 617], [10, 617], [40, 545], [95, 495], [180, 455], [212, 420], [217, 316], [203, 303], [195, 286], [192, 269], [192, 256], [183, 253], [177, 229], [172, 203], [173, 169], [180, 149], [197, 126], [220, 103], [237, 94]]
+  },
+  "about": {
+    "commits": [
+      {
+        "message": "feat: exploring GenAI, LLMs, RAG and MCP servers",
+        "date": "now"
+      },
+      {
+        "message": "learn: DevOps and Docker",
+        "date": "now"
+      },
+      {
+        "message": "practice: DSA with C++",
+        "date": "now"
+      },
+      {
+        "message": "init: full-stack developer, B.Tech student",
+        "date": "B.Tech"
+      }
+    ]
+  },
+  "stack": {
+    "tools": ["JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Express", "MongoDB", "PostgreSQL", "MySQL", "Prisma", "Python", "C++", "Tailwind CSS", "Docker", "AWS", "Git"]
+  },
+  "projects": "auto",
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://instagram.com/suryaveer_suraj"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Suraj0950"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/surajkumar9630"
+    },
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "surajsuryaveer@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#F9F1FC",
+      "border": "#E5D1EE",
+      "text": "#18081F",
+      "muted": "#705A7C",
+      "levels": ["#EFE1F4", "#E2C0F2", "#C47DEA", "#9B14D8", "#64009C"],
+      "portrait": ["#E6C8F4", "#D49AEE", "#BD66E6", "#9B14D8", "#7A0CB0", "#560780", "#2E0347"],
+      "backdrop": ["#F1E6F6", "#ECDAF4", "#E6CBF3", "#DFBCF1", "#D2A0EE"],
+      "name": {
+        "ink": ["#7A00D6", "#D100B8"],
+        "grid": ["#EFE1F4", "#E2C0F2", "#C47DEA", "#9B14D8", "#64009C"]
+      }
+    },
+    "dark": {
+      "card": "#110914",
+      "border": "#2B1735",
+      "text": "#F9F1FC",
+      "muted": "#A590B2",
+      "levels": ["#1F0F26", "#3B0F5C", "#69149E", "#A927E8", "#F53FE0"],
+      "portrait": ["#2F0C49", "#4A1070", "#69149E", "#8C1CCB", "#B92FEC", "#E55FF0", "#FAC4FA"],
+      "backdrop": ["#160C1A", "#1F0F26", "#2C1040", "#3A1157", "#48146C"],
+      "name": {
+        "ink": ["#A93BFF", "#FF2FD6"],
+        "grid": ["#1F0F26", "#3B0F5C", "#69149E", "#A927E8", "#F53FE0"]
+      }
+    }
+  }
+}

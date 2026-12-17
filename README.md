@@ -1,11 +1,7 @@
 <!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 
 <p align="center">
-<<<<<<< HEAD
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Aspiring Forward Deployed Engineer, Currently I am Full Stack & Gen AI developer who builds Robust and Scaleable Applications. Jharkhand, India."></picture>
-=======
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="SURAJ: Full Stack & GenAI Developer, Aspiring Forward Deployed Engineer. Jharkhand, India."></picture>
->>>>>>> b5a31470638cb7533b90afcb2febc39554d5d8e0
 </p>
 
 <p align="center">
@@ -49,3 +45,4 @@
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 </p>
++

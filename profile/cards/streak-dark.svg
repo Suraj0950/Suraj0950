@@ -390,6 +390,7 @@
 <rect x="966" y="144" width="15" height="15" rx="3.3" fill="#1F0F26" />
 <rect x="966" y="162" width="15" height="15" rx="3.3" fill="#1F0F26" />
 <rect x="966" y="180" width="15" height="15" rx="3.3" fill="#1F0F26" />
+<rect x="966" y="198" width="15" height="15" rx="3.3" fill="#1F0F26" />
 <g class="fade" style="animation-delay:0.17s"><rect x="66" y="126" width="15" height="15" rx="3.3" fill="#3B0F5C" /></g>
 <g class="fade" style="animation-delay:0.21s"><rect x="84" y="180" width="15" height="15" rx="3.3" fill="#F53FE0" /><rect x="84" y="216" width="15" height="15" rx="3.3" fill="#69149E" /></g>
 <g class="fade" style="animation-delay:0.24s"><rect x="102" y="198" width="15" height="15" rx="3.3" fill="#69149E" /></g>

@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 266 commits, 9 prs, 0 issues, 4 stars, 14 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: 266 commits, 9 prs, 0 issues, 4 stars, 15 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript 45%, TypeScript 43%, C++ 6%, CSS 5%, Other 2%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="419 contributions in the last year. Current streak 0 days, longest 23 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="420 contributions in the last year. Current streak 1 day, longest 23 days."></picture>
 </p>
 
 <p align="center">
@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Suraj0950/DSA-Practice"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="DSA-Practice: VS Code DSA practice repository 🧑🏻‍💻 C++. Tags: "></picture></a>
-<a href="https://github.com/Suraj0950/FYPM-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="FYPM-System: The Final Year Project Management System is a web application that helps students, supervisors, and administrators manage final year projects efficiently. It allows proposal submission, project tracking, document uploads, and supervisor feedback through a centralized platform. JavaScript. Tags: "></picture></a>
+<a href="https://github.com/Suraj0950/Krikbuzz-Live"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Krikbuzz-Live: Krikbuzz Live is a real-time cricket match centre delivering lightning-fast live scores, ball-by-ball updates, live commentary, predictions, and fan chats. Built for millions of concurrent fans with instant synchronization, seamless reconnection, and uninterrupted match tracking. . Tags: "></picture></a>
+<a href="https://github.com/Suraj0950/DSA-Practice"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="DSA-Practice: VS Code DSA practice repository 🧑🏻‍💻 C++. Tags: "></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/Suraj0950/UiStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="UiStudio:  TypeScript. Tags: "></picture></a>
-<a href="https://github.com/Suraj0950/NotesBuddy"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="NotesBuddy: NotesBuddy is a smart study platform for college students, offering clean, organized notes and easy access to PYQs in one place. Study faster, revise smarter, and stay exam-ready with a simple, distraction-free interface built to make learning easier and more effective. JavaScript. Tags: "></picture></a>
+<a href="https://github.com/Suraj0950/FYPM-System"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="FYPM-System: The Final Year Project Management System is a web application that helps students, supervisors, and administrators manage final year projects efficiently. It allows proposal submission, project tracking, document uploads, and supervisor feedback through a centralized platform. JavaScript. Tags: "></picture></a>
+<a href="https://github.com/Suraj0950/UiStudio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="UiStudio:  TypeScript. Tags: "></picture></a>
 </p>
 
 <p align="center">

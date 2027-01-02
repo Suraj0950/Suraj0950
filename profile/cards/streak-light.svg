@@ -391,6 +391,7 @@
 <rect x="966" y="162" width="15" height="15" rx="3.3" fill="#EFE1F4" />
 <rect x="966" y="180" width="15" height="15" rx="3.3" fill="#EFE1F4" />
 <rect x="966" y="198" width="15" height="15" rx="3.3" fill="#EFE1F4" />
+<rect x="966" y="216" width="15" height="15" rx="3.3" fill="#EFE1F4" />
 <g class="fade" style="animation-delay:0.1s"><rect x="30" y="126" width="15" height="15" rx="3.3" fill="#E2C0F2" /></g>
 <g class="fade" style="animation-delay:0.14s"><rect x="48" y="180" width="15" height="15" rx="3.3" fill="#9B14D8" /><rect x="48" y="216" width="15" height="15" rx="3.3" fill="#E2C0F2" /></g>
 <g class="fade" style="animation-delay:0.17s"><rect x="66" y="198" width="15" height="15" rx="3.3" fill="#E2C0F2" /></g>
